@@ -1,0 +1,14 @@
+servidor
+*.o
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.exe
+core
+*.out
+build/
+.env
+.vscode/
+.idea/
+.DS_Store
