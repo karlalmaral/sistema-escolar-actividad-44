@@ -16,4 +16,4 @@ int main() {
     Servidor servidor(8080, "public/");
     servidor.ejecutar();
     return 0;
-}
+}// feature: login con sesiones
